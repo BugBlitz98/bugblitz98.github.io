@@ -1,0 +1,1473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>All 20+ Applications & Developer Tools | Visuo Labs (Animesh &amp; Sangita Manna)</title>
+  <meta name="description" content="Browse the complete catalog of 20+ multi-platform software applications, visual developer tools, productivity suites, and games crafted by Animesh Manna across Google Play, Apple App Store, Microsoft Store, Chrome Web Store, and Open VSX." />
+  <meta name="keywords" content="Animesh Manna, Visuo Labs, Apps Directory, JSON Viewer, XML Viewer, YAML Viewer, MongoLens, Graph Notes, Canvas Notes Studio, GLB Viewer, Mermaid Studio, iOS Apps, Android Apps, Windows Apps" />
+  <meta name="author" content="Animesh Manna & Sangita Manna" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#050709" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://bugblitz98.github.io/apps.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bugblitz98.github.io/apps.html" />
+  <meta property="og:site_name" content="Visuo Labs" />
+  <meta property="og:title" content="All 20+ Applications & Developer Tools | Animesh Manna" />
+  <meta property="og:description" content="Explore 20+ high-utility applications, SaaS platforms, and developer extensions across Android, iOS, macOS, Windows, and Web." />
+  <meta property="og:image" content="https://bugblitz98.github.io/assets/hero_dark_bg.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #050709;
+      --bg-alt: #080b10;
+      --bg-card: rgba(13, 17, 24, 0.72);
+      --surface: rgba(255, 255, 255, 0.035);
+      --surface-hover: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.085);
+      --border-hover: rgba(204, 255, 0, 0.45);
+      
+      --lime: #ccff00;
+      --lime-glow: rgba(204, 255, 0, 0.3);
+      --cyan: #3ef0ff;
+      --cyan-glow: rgba(62, 240, 255, 0.25);
+      --green: #22ffa0;
+      --green-glow: rgba(34, 255, 160, 0.2);
+      --purple: #a78bfa;
+      --purple-glow: rgba(167, 139, 250, 0.25);
+      --amber: #f59e0b;
+      --apple: #f5f5f7;
+      --microsoft: #00a4ef;
+
+      --text: #fbfbf7;
+      --text-ivory: #f3f4ee;
+      --text-secondary: #9ea4b0;
+      --muted: #646b76;
+      --card-radius: 18px;
+    }
+
+    *, *::before, *::after {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      max-width: 100%;
+      width: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 400;
+      overflow-x: hidden;
+      max-width: 100%;
+      width: 100%;
+      position: relative;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ambient Noise & Grid */
+    body::before {
+      content: '';
+      position: fixed; inset: 0; z-index: 1; pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      opacity: 0.7;
+    }
+
+    .grid-bg {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse 90% 70% at 50% 15%, black 0%, transparent 80%);
+    }
+
+    .orb {
+      position: fixed; border-radius: 50%; filter: blur(140px);
+      pointer-events: none; z-index: 0;
+    }
+    .orb-1 {
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(204, 255, 0, 0.06), transparent 70%);
+      top: -150px; left: -100px;
+    }
+    .orb-2 {
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(62, 240, 255, 0.05), transparent 70%);
+      bottom: -100px; right: -100px;
+    }
+
+    .wrap {
+      position: relative; z-index: 2;
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    /* HEADER */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      padding: 14px 0;
+      background: rgba(5, 7, 9, 0.88);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand-link {
+      text-decoration: none;
+      display: flex; align-items: center; gap: 12px;
+      flex-shrink: 0;
+    }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: #ffffff;
+      color: #000000;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-family: 'Space Grotesk', sans-serif;
+      font-size: 17px;
+      box-shadow: 0 0 16px rgba(255, 255, 255, 0.3);
+      flex-shrink: 0;
+    }
+    .logo-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 18px;
+      letter-spacing: -0.3px;
+      color: #ffffff;
+      display: flex; flex-direction: column;
+      line-height: 1.15;
+    }
+    .logo-author {
+      font-size: 11px; font-weight: 500; font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-secondary);
+    }
+    .nav-store-links {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .nav-store-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12.5px; font-weight: 600;
+      color: var(--text-secondary);
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+    .nav-store-btn:hover {
+      background: var(--surface-hover);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .nav-cta-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12.5px; font-weight: 700;
+      background: var(--lime);
+      color: #000000;
+      border: 1px solid var(--lime);
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 0 0 18px var(--lime-glow);
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+    .nav-cta-btn:hover {
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #000000;
+      transform: translateY(-1px);
+    }
+
+    /* CATALOG HERO BANNER */
+    .catalog-hero {
+      padding: 48px 0 32px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(204, 255, 0, 0.03) 0%, transparent 100%);
+    }
+    .catalog-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 1.6px; text-transform: uppercase;
+      color: var(--lime);
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.3);
+      padding: 6px 16px; border-radius: 100px;
+      margin-bottom: 16px;
+    }
+    .catalog-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(38px, 6vw, 68px);
+      letter-spacing: 1.5px;
+      color: #ffffff;
+      line-height: 1;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .catalog-title span {
+      color: var(--lime);
+      text-shadow: 0 0 30px var(--lime-glow);
+    }
+    .catalog-sub {
+      font-size: clamp(14px, 1.8vw, 16px);
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin: 0 auto;
+      line-height: 1.65;
+    }
+
+    /* CONTROLS & FILTERS */
+    .controls-section {
+      padding: 24px 0 16px;
+      position: sticky; top: 64px; z-index: 90;
+      background: linear-gradient(180deg, rgba(5, 7, 9, 0.96) 80%, rgba(5, 7, 9, 0) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .controls-wrapper {
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .search-and-filters {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      flex-wrap: wrap;
+    }
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+      max-width: 440px;
+    }
+    .search-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 16px 11px 40px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .search-input:focus {
+      border-color: var(--lime);
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: 0 0 16px var(--lime-glow);
+    }
+    .search-input::placeholder { color: var(--muted); }
+    .search-icon {
+      position: absolute; left: 14px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .search-clear {
+      position: absolute; right: 12px; top: 50%;
+      transform: translateY(-50%);
+      background: none; border: none;
+      color: var(--muted); cursor: pointer;
+      display: none; padding: 4px;
+    }
+    .search-clear:hover { color: #ffffff; }
+
+    .filter-chips {
+      display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+    }
+    .filter-chip {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex; align-items: center; gap: 6px;
+      white-space: nowrap;
+    }
+    .filter-chip:hover {
+      background: var(--surface-hover);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+    .filter-chip.active {
+      background: var(--lime);
+      color: #000000;
+      border-color: var(--lime);
+      box-shadow: 0 0 16px var(--lime-glow);
+    }
+    .filter-chip .chip-count {
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+    .filter-chip.active .chip-count {
+      background: rgba(0, 0, 0, 0.2);
+      color: #000000;
+    }
+
+    .platform-sub-filters {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap;
+      padding-top: 4px;
+    }
+    .platform-filter-group {
+      display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    }
+    .platform-label {
+      font-size: 11.5px; font-weight: 600;
+      color: var(--muted); text-transform: uppercase;
+      letter-spacing: 0.8px; white-space: nowrap;
+    }
+    .platform-selector {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+      flex-wrap: wrap;
+    }
+    .plat-btn {
+      background: none; border: none;
+      color: var(--text-secondary);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex; align-items: center; gap: 5px;
+      white-space: nowrap;
+    }
+    .plat-btn:hover { color: #ffffff; }
+    .plat-btn.active {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .results-bar-text {
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+    }
+
+    /* APPS GRID */
+    .apps-section {
+      padding: 24px 0 80px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--card-radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+      backdrop-filter: blur(12px);
+    }
+    .card:hover {
+      border-color: rgba(204, 255, 0, 0.35);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), 0 0 20px rgba(204, 255, 0, 0.12);
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .icon-container {
+      width: 54px; height: 54px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    .app-icon-img {
+      width: 100%; height: 100%; object-fit: cover;
+    }
+    .app-icon-fallback {
+      font-size: 24px;
+    }
+
+    .badge-group {
+      display: flex; flex-direction: column; align-items: flex-end; gap: 5px;
+    }
+    .tag-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .tag-live {
+      background: rgba(34, 255, 160, 0.12);
+      color: var(--green);
+      border: 1px solid rgba(34, 255, 160, 0.3);
+    }
+    .tag-featured {
+      background: rgba(204, 255, 0, 0.12);
+      color: var(--lime);
+      border: 1px solid rgba(204, 255, 0, 0.3);
+    }
+    .tag-microsoft {
+      background: rgba(0, 164, 239, 0.12);
+      color: var(--microsoft);
+      border: 1px solid rgba(0, 164, 239, 0.3);
+    }
+    .tag-apple {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .tag-category {
+      font-size: 10.5px;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .platform-badges {
+      display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px;
+    }
+    .plat-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--text-secondary);
+    }
+
+    .card-body {
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    .card-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 17.5px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .card-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .btn-get-app {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      color: #03080c;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-get-app:hover {
+      background: var(--lime);
+      color: #000000;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px var(--lime-glow);
+    }
+    .btn-get-app.web-btn {
+      background: rgba(204, 255, 0, 0.1);
+      border: 1px solid rgba(204, 255, 0, 0.35);
+      color: var(--lime);
+    }
+    .btn-get-app.web-btn:hover {
+      background: var(--lime);
+      color: #000000;
+      box-shadow: 0 4px 16px var(--lime-glow);
+    }
+    .btn-details-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(204, 255, 0, 0.08);
+      border: 1px solid rgba(204, 255, 0, 0.35);
+      color: var(--lime);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-details-link:hover {
+      background: var(--lime);
+      color: #000000;
+      box-shadow: 0 0 14px var(--lime-glow);
+      transform: translateY(-1px);
+    }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 60px 20px;
+      display: none;
+    }
+    .empty-state.visible { display: block; }
+    .empty-icon { font-size: 36px; margin-bottom: 10px; opacity: 0.6; }
+    .empty-title { font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .empty-desc { color: var(--muted); font-size: 14px; }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 32px;
+      background: rgba(3, 5, 8, 0.96);
+      position: relative; z-index: 2;
+    }
+    .footer-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 20px;
+    }
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px; letter-spacing: 1px; color: #ffffff;
+    }
+    .footer-desc { font-size: 12.5px; color: var(--muted); }
+    .footer-links {
+      display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    }
+    .footer-link {
+      font-size: 12.5px; color: var(--text-secondary);
+      text-decoration: none; transition: color 0.2s;
+    }
+    .footer-link:hover { color: var(--lime); }
+    .footer-copy {
+      font-size: 12px; color: var(--muted);
+      width: 100%; text-align: center; margin-top: 26px; padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.04);
+    }
+    .footer-copy a { color: var(--text-secondary); text-decoration: none; }
+    .footer-copy a:hover { color: var(--lime); }
+
+    @media (max-width: 768px) {
+      .search-and-filters { flex-direction: column; align-items: stretch; }
+      .search-box { max-width: 100%; }
+      .cards-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ambient Light Orbs & Grid -->
+  <div class="grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand-link">
+        <div class="brand-icon">V</div>
+        <div class="logo-text">
+          VISUO LABS
+          <span class="logo-author">by Animesh &amp; Sangita Manna</span>
+        </div>
+      </a>
+      <div class="nav-store-links">
+        <a href="index.html" class="nav-store-btn" title="Back to Home / Portfolio">
+          ← Back to Home
+        </a>
+        <a href="journey.html" class="nav-store-btn" title="Founder Story">
+          Story &amp; Journey
+        </a>
+        <a href="index.html#contact" class="nav-cta-btn">
+          ⚡ Work With Us / Contact
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CATALOG HERO BANNER -->
+  <section class="catalog-hero">
+    <div class="wrap">
+      <div class="catalog-badge">
+        <span>COMPLETE SOFTWARE SUITE • 20+ MULTI-PLATFORM PRODUCTS</span>
+      </div>
+      <h1 class="catalog-title">
+        ALL APPLICATIONS &amp; <span>DEVELOPER TOOLS</span>
+      </h1>
+      <p class="catalog-sub">
+        Explore high-utility graph visualizers, desktop note-taking software, medical Rx generators, database clients, and browser extensions crafted by <strong style="color:var(--text);">Animesh Manna</strong> (8+ Years Craft) &amp; <strong style="color:var(--text);">Sangita Manna</strong> (4+ Years Experience).
+      </p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <!-- STICKY FILTER & SEARCH CONTROLS -->
+    <div class="controls-section" id="apps">
+      <div class="controls-wrapper">
+        <div class="search-and-filters">
+          <!-- Search box -->
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="appSearch" class="search-input" placeholder="Search apps by name, feature (JSON, Mongo, Prescription, Notes, 3D)..." autocomplete="off" />
+            <button id="searchClear" class="search-clear" title="Clear search">✕</button>
+          </div>
+
+          <!-- Category filter chips -->
+          <div class="filter-chips">
+            <button class="filter-chip active" data-category="all">
+              All Apps <span class="chip-count" id="chipCountAll">20</span>
+            </button>
+            <button class="filter-chip" data-category="dev-tools">
+              Developer Tools <span class="chip-count">10</span>
+            </button>
+            <button class="filter-chip" data-category="productivity">
+              Productivity &amp; Medical <span class="chip-count">4</span>
+            </button>
+            <button class="filter-chip" data-category="visual-notes">
+              Visual Notes &amp; 3D <span class="chip-count">2</span>
+            </button>
+            <button class="filter-chip" data-category="games">
+              Games &amp; Fun <span class="chip-count">5</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Secondary Platform Selectors -->
+        <div class="platform-sub-filters">
+          <div class="platform-filter-group">
+            <span class="platform-label">Filter by Store:</span>
+            <div class="platform-selector">
+              <button class="plat-btn active" data-platform="all">All</button>
+              <button class="plat-btn" data-platform="android">Android</button>
+              <button class="plat-btn" data-platform="apple">Apple (iOS &amp; Mac)</button>
+              <button class="plat-btn" data-platform="windows">Windows</button>
+              <button class="plat-btn" data-platform="web">Web</button>
+              <button class="plat-btn" data-platform="chrome">Chrome</button>
+              <button class="plat-btn" data-platform="vscode">VS Code</button>
+            </div>
+          </div>
+          <div class="results-bar-text">
+            <span id="resultsCount">Showing all 20 applications</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- APPS GRID -->
+    <section class="apps-section">
+      <div class="cards-grid" id="appsGrid">
+
+        <!-- 1. Canvas Notes Studio (Mac / Windows) -->
+        <div class="card featured-card" data-category="visual-notes" data-platforms="apple windows" data-title="canvas notes studio visual notes mindmap infinite canvas local first mac windows" data-pkg="canvas-notes-studio">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/d9/b3/3fd9b35e-ccb9-2b03-3445-6d9dc9ed5893/icon.png/180x180bb.png" alt="Canvas Notes Studio Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🎨</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-featured">Mac &amp; Windows</span>
+              <span class="tag-category">Desktop App</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🍎 macOS</span>
+            <span class="plat-badge">🪟 Windows 11/10</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Canvas Notes Studio</h3>
+            <p class="card-desc">Visual note-taking and infinite mindmap canvas. Connect thoughts, organize complex ideas visually, with local-first secure storage.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=canvas-notes-studio" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://apps.apple.com/us/app/canvas-notes-studio/id6794408320?mt=12" target="_blank" rel="noopener" class="btn-get-app" title="Get for Mac">
+                Mac App
+              </a>
+              <a href="https://apps.microsoft.com/search/publisher?name=Visuo+Labs&hl=en-US&gl=IN" target="_blank" rel="noopener" class="btn-get-app" title="Get on Microsoft Store">
+                Windows
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Easy Prescription Maker (iOS) -->
+        <div class="card featured-card" data-category="productivity" data-platforms="apple" data-title="easy prescription maker doctor medical prescription rx rx creator iphone" data-pkg="id6796944989">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/78/24/c4782443-aaaa-68ae-8134-56fa974fe69e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180wa.png" alt="Easy Prescription Maker Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">💊</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-apple">App Store</span>
+              <span class="tag-category">Medical &amp; Health</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">📱 iPhone</span>
+            <span class="plat-badge"> iOS</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Easy Prescription Maker</h3>
+            <p class="card-desc">Professional digital prescription and Rx generator for healthcare practitioners. Create, print, and export patient prescriptions in seconds.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=easy-prescription-maker" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://apps.apple.com/us/app/easy-prescription-maker/id6796944989" target="_blank" rel="noopener" class="btn-get-app">
+              Get on App Store
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. JSON Viewer (Multi-Platform Ecosystem) -->
+        <div class="card featured-card" data-category="dev-tools" data-platforms="android apple windows web chrome vscode" data-title="json viewer graph visualizer web chrome extension vs code store android" data-pkg="jsonviewer-tools">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/97y0u9aI0Q-n-cZqG0q1hG1c2v_iXl_v-2=s180-rw" alt="JSON Viewer Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🌿</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-featured">Multi-Platform</span>
+              <span class="tag-category">Flagship SaaS Suite</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🌐 jsonviewer.tools</span>
+            <span class="plat-badge">🧩 Chrome Web Store</span>
+            <span class="plat-badge">⚡ Open VSX / VS Code</span>
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">JSON Viewer - Graph Visualizer</h3>
+            <p class="card-desc">Transform complex JSON payloads into clear interactive node graphs, tree diagrams, and formatted structures with instant search.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=json-viewer" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://jsonviewer.tools" target="_blank" rel="noopener" class="btn-get-app web-btn" title="Open jsonviewer.tools">
+                Web App
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.animesh.jsonviewer" target="_blank" rel="noopener" class="btn-get-app">
+                Google Play
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Graph Notes (Android & iOS) -->
+        <div class="card" data-category="visual-notes" data-platforms="android apple" data-title="graph notes visual notes mindmap nodes connected thinking knowledge android ios" data-pkg="com.graphnotes">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/uR1_1d5Xj6qW7Z9n_pXl8wA9j6vL_v-3=s180-rw" alt="Graph Notes Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🧠</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Knowledge Graph</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+            <span class="plat-badge">📱 iOS</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Graph Notes – Visual Notes</h3>
+            <p class="card-desc">Connect thoughts non-linearly using an interactive visual node network. Map concepts, link ideas, and brainstorm freely on mobile.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=graph-notes" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.graphnotes" target="_blank" rel="noopener" class="btn-get-app">
+                Android
+              </a>
+              <a href="https://apps.apple.com/us/app/graph-notes-visual-notes/id6796935222" target="_blank" rel="noopener" class="btn-get-app">
+                iOS
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. MongoLens (Android & Web) -->
+        <div class="card" data-category="dev-tools" data-platforms="android web" data-title="mongolens mongodb client database collections queries explorer android web" data-pkg="com.mongolens">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/rZCuYqwtbdRCnHwr6oM3kXrGK4XfCQ5ag5ESFjtdHTKzn4s7-gZZnKGG6ap4KmPhS9q3B8hAt9AK-2VZh3Mc=s180-rw" alt="MongoLens Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🔭</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Database Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+            <span class="plat-badge">🌐 mongolens.com</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">MongoLens - MongoDB Client</h3>
+            <p class="card-desc">Connect and manage MongoDB databases seamlessly. Run queries, view collections, and edit documents with an intuitive UI.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=mongolens" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://mongolens.com" target="_blank" rel="noopener" class="btn-get-app web-btn" title="Open mongolens.com">
+                Website
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.mongolens" target="_blank" rel="noopener" class="btn-get-app">
+                Google Play
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. YourOrgTree (Web & Windows) -->
+        <div class="card" data-category="productivity" data-platforms="windows web" data-title="yourorgtree organization chart hierarchy company structure team windows web" data-pkg="yourorgtree">
+          <div class="card-top">
+            <div class="icon-container">
+              <div class="app-icon-fallback">🌲</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-microsoft">Windows</span>
+              <span class="tag-category">Business Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🌐 yourorgtree.com</span>
+            <span class="plat-badge">🪟 Windows 11/10</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">YourOrgTree - Org Chart Maker</h3>
+            <p class="card-desc">Interactive organizational hierarchy &amp; team chart maker. Visualize company structures, department trees, and export high-res charts directly in browser &amp; Windows.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=yourorgtree" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://yourorgtree.com" target="_blank" rel="noopener" class="btn-get-app web-btn" title="Open Web App">
+                Web App
+              </a>
+              <a href="https://apps.microsoft.com/search/publisher?name=Visuo+Labs&hl=en-US&gl=IN" target="_blank" rel="noopener" class="btn-get-app">
+                Windows
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. GLB Viewer 3D (Android & iOS) -->
+        <div class="card" data-category="visual-notes" data-platforms="android apple" data-title="glb viewer 3d model gltf glb inspector augmented reality render android ios" data-pkg="com.glbviewer">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/yD9T_5wO7qU8Z8_pXl8wA9j6vL_v-4=s180-rw" alt="GLB Viewer Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">📦</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">3D Graphics</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+            <span class="plat-badge">📱 iOS</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">GLB Viewer – 3D Model Viewer</h3>
+            <p class="card-desc">High-performance 3D engine for GLB and glTF assets. Inspect meshes, materials, lighting presets, animations, and AR visualization.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=glb-viewer" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.glbviewer" target="_blank" rel="noopener" class="btn-get-app">
+                Android
+              </a>
+              <a href="https://apps.apple.com/us/app/glb-viewer-3d-model-viewer/id6796935189" target="_blank" rel="noopener" class="btn-get-app">
+                iOS
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. XML Viewer (Android) -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="xml viewer graph visualizer parser tree syntax android" data-pkg="com.animesh.xmlviewer">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/BGfxOJd5Qd3A0p_vQ56tw4bev4STCFRiQfruTIPIqVMgfo8-2hNNz98Pa8y7S-IkprU71G1Lcvpxkv6W_WUrYg=s180-rw" alt="XML Viewer Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">📐</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Developer Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">XML Viewer - Graph Visualizer</h3>
+            <p class="card-desc">Render nested XML structures as clean, readable interactive node graphs without squinting at tedious raw markup.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=xml-viewer" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.animesh.xmlviewer" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 9. YAML Viewer (Android) -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="yaml viewer graph visualizer config kubernetes docker android" data-pkg="com.animesh.yamlviewer">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/J4nYmtNpz49bUehvjX8_vv3qP4uMXtccVOko6_vckdQIaQuQWiwmHyJ4lWpW7FSwIsRxVaudeJZ51bUr7CZxzA=s180-rw" alt="YAML Viewer Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">📜</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Developer Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">YAML Viewer - Graph Visualizer</h3>
+            <p class="card-desc">Visualize YAML configuration files into interactive diagrams. Ideal for inspecting CI/CD pipelines, Kubernetes, and Docker configs.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=yaml-viewer" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.animesh.yamlviewer" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 10. Mermaid Studio (Android) -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="mermaid studio diagram editor flowchart sequence architecture graphs android" data-pkg="com.mermaidviewer">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/XgmQFZ9FYXmXxCCXyryT-lnHWo51vDSwqxZBsE7x_MWr7sxgrIyGYV4xGVMMbZ5MQgWIByzhmSCQF3f0VLxsKg=s180-rw" alt="Mermaid Studio Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🧜‍♀️</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Diagram Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Mermaid Studio: Diagram Editor</h3>
+            <p class="card-desc">Write Mermaid-js markdown syntax and generate flowcharts, sequence diagrams, class models, and state graphs instantly.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=mermaid-studio" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.mermaidviewer" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 11. HTML Runner (Android) -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="html runner live web editor javascript css preview playground android" data-pkg="app.htmlrunner">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/ixSq6yTj0lJoFDc6W8mU5yd8r_gtjXYJASkwSiNaDau3nZdwg6d_Nfzxrz8l54YWNlpNNi9IyWYk8-gody_ixH0=s180-rw" alt="HTML Runner Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">⚡</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Web Playground</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">HTML Runner: Live Web Editor</h3>
+            <p class="card-desc">Instant web coding sandbox on mobile. Write HTML, CSS, and JS with instant preview, console debugger, and offline support.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=html-runner" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=app.htmlrunner" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 12. JSON Compare (Android) -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="json compare diff viewer side by side visual delta comparison android" data-pkg="com.jsoncompare">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/CwmEy5qigZRZsj0Hzc09v2YnY5W3bAAER0vtkg4YGzNaeYjgrewP2HO8kj6SUFtIq5tmLcpV20ExsAuMVvilqg=s180-rw" alt="JSON Compare Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🔍</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Developer Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">JSON Compare – Diff &amp; Viewer</h3>
+            <p class="card-desc">Compare two JSON files side-by-side with color-coded diff highlighting, key matching, and syntax error detection.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=json-compare" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.jsoncompare" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 13. Chart Maker (Android) -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="chart maker graph creator bar pie line radar statistics visualizer android" data-pkg="com.chartmaker">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/NbK2L6aDbntt5sXGcjaUOP-0ScvJQmt83MJa6wZqXHkw0X0rfQRtD_lT0V5iQfKRNRDCDOo071ySkobbZHG8=s180-rw" alt="Chart Maker Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">📊</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Design &amp; Charts</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Chart Maker - Graph Creator</h3>
+            <p class="card-desc">Create sleek, customizable charts (bar, line, pie, radar) with customizable color palettes, live data inputs, and high-res image exports.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=chart-maker" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.chartmaker" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 14. Gym Timetable Maker (Android) -->
+        <div class="card" data-category="productivity" data-platforms="android" data-title="gym timetable maker workout planner fitness schedule routines split exercises android" data-pkg="com.gymtimetablemaker">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/DifPMyS6VU6E_zyNK0J20q-EMiGYGR97dDIi24xNz9pZZrkIIX-7YrOUOLPq7b6T77X8TuZOW5JplKbvXVw1=s180-rw" alt="Gym Timetable Maker Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">💪</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Fitness &amp; Routine</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Gym Timetable Maker</h3>
+            <p class="card-desc">Build customized weekly workout splits, timetable schedules, and exercise routines with ease to stay consistent at the gym.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=gym-timetable-maker" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.gymtimetablemaker" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 15. Connect Path Puzzle (Android & iOS) -->
+        <div class="card" data-category="games" data-platforms="android apple" data-title="connect path puzzle logic brain teaser flow line grid colors android ios" data-pkg="com.pathflow">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/QXAWIKh79SK4TgUNHdbYudwxsBlVQV4KhsRJSiKDhdl3okXtOTV7dprBQU76A81gJvFb_YYo1x5aG0bgZSVtQ98=s180-rw" alt="Connect Path Puzzle Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🧩</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Puzzle Game</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+            <span class="plat-badge">📱 iOS</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Connect Path Puzzle Game</h3>
+            <p class="card-desc">Addictive logic brain teaser. Connect matching color nodes without overlapping lines across 500+ progressive difficulty stages.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=connect-path" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.pathflow" target="_blank" rel="noopener" class="btn-get-app">
+                Play
+              </a>
+              <a href="https://apps.apple.com/us/app/connect-path-puzzle-game/id6796935222" target="_blank" rel="noopener" class="btn-get-app">
+                iOS
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16. Pocket Donkey (Android & iOS) -->
+        <div class="card" data-category="games" data-platforms="android apple" data-title="pocket donkey arcade classic card game fun multiplayer android ios" data-pkg="com.pocketdonkey">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/97y0u9aI0Q-n-cZqG0q1hG1c2v_iXl_v-16=s180-rw" alt="Pocket Donkey Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🫏</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Card Game</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+            <span class="plat-badge">📱 iOS</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Pocket Donkey - Classic Card Game</h3>
+            <p class="card-desc">The beloved multiplayer Donkey card game reimagined for mobile with smooth physics, animated avatars, and local AI players.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=pocket-donkey" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <div class="card-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.pocketdonkey" target="_blank" rel="noopener" class="btn-get-app">
+                Play
+              </a>
+              <a href="https://apps.apple.com/us/app/pocket-donkey/id6796935333" target="_blank" rel="noopener" class="btn-get-app">
+                iOS
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17. Word Hunt (Android) -->
+        <div class="card" data-category="games" data-platforms="android" data-title="word hunt vocabulary puzzle word search brain teaser android" data-pkg="com.wordhunt">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/97y0u9aI0Q-n-cZqG0q1hG1c2v_iXl_v-17=s180-rw" alt="Word Hunt Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🔤</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Word Game</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Word Hunt – Vocabulary Master</h3>
+            <p class="card-desc">Swipe letters to uncover hidden anagrams and build vocabulary with 1,000+ hand-crafted puzzle levels.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=word-hunt" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.wordhunt" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 18. Block Puzzle Mania (Android) -->
+        <div class="card" data-category="games" data-platforms="android" data-title="block puzzle mania tetris casual arcade grid logic android" data-pkg="com.blockpuzzlemania">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/97y0u9aI0Q-n-cZqG0q1hG1c2v_iXl_v-18=s180-rw" alt="Block Puzzle Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🧱</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Arcade</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Block Puzzle Mania</h3>
+            <p class="card-desc">Relaxing grid block placement game. Clear horizontal and vertical rows to rack up high combo streaks and scores.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=block-puzzle" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.blockpuzzlemania" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 19. Fly My Dragon (Android) -->
+        <div class="card" data-category="games" data-platforms="android" data-title="fly my dragon arcade tap casual flying obstacle course android" data-pkg="com.flymydragon">
+          <div class="card-top">
+            <div class="icon-container">
+              <img class="app-icon-img" src="https://play-lh.googleusercontent.com/97y0u9aI0Q-n-cZqG0q1hG1c2v_iXl_v-19=s180-rw" alt="Fly My Dragon Icon" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+              <div class="app-icon-fallback" style="display:none;">🐉</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Casual Action</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Fly My Dragon – Arcade Tapper</h3>
+            <p class="card-desc">Guide your dragon across treacherous flying obstacle courses, dodge hazards, and collect magical flame powerups.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=fly-my-dragon" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.flymydragon" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- 20. Code Snippets & Utility -->
+        <div class="card" data-category="dev-tools" data-platforms="android" data-title="regex tester syntax checker regex evaluator pattern validator android" data-pkg="com.regextester">
+          <div class="card-top">
+            <div class="icon-container">
+              <div class="app-icon-fallback">⚙️</div>
+            </div>
+            <div class="badge-group">
+              <span class="tag-pill tag-live">Live</span>
+              <span class="tag-category">Developer Tool</span>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span class="plat-badge">🤖 Android</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Regex Tester &amp; Evaluator</h3>
+            <p class="card-desc">Real-time regular expression testing engine on mobile. Test regular expressions against text payloads with match highlighting.</p>
+          </div>
+          <div class="card-footer">
+            <a href="app.html?id=regex-tester" class="btn-details-link" title="View Specifications, Features & Details">
+              Details &amp; Specs →
+            </a>
+            <a href="https://play.google.com/store/apps/dev?id=6046479877521936919" target="_blank" rel="noopener" class="btn-get-app">
+              Google Play
+            </a>
+          </div>
+        </div>
+
+        <!-- Empty State When Search Finds Nothing -->
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">🔍</div>
+          <div class="empty-title">No applications found</div>
+          <p class="empty-desc">Try searching with different terms or reset your category/platform filters.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">Visuo Labs</div>
+        <div class="footer-desc">Crafted &amp; Engineered by Animesh Manna &amp; Sangita Manna • Available across Android, iOS, Mac, Windows &amp; Web.</div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="journey.html" class="footer-link">Story &amp; Journey</a>
+        <a href="index.html#experience" class="footer-link">Experience</a>
+        <a href="index.html#contact" class="footer-link" style="color:var(--lime);">Contact</a>
+        <a href="https://jsonviewer.tools" target="_blank" rel="noopener" class="footer-link" style="color:var(--cyan);">jsonviewer.tools</a>
+        <a href="https://yourorgtree.com" target="_blank" rel="noopener" class="footer-link" style="color:var(--green);">yourorgtree.com</a>
+        <a href="https://mongolens.com" target="_blank" rel="noopener" class="footer-link" style="color:var(--purple);">mongolens.com</a>
+        <a href="https://play.google.com/store/apps/dev?id=6046479877521936919" target="_blank" rel="noopener" class="footer-link">Google Play</a>
+        <a href="https://apps.apple.com/us/developer/animesh-manna/id6789635189" target="_blank" rel="noopener" class="footer-link">Apple App Store</a>
+      </div>
+      <div class="footer-copy">
+        © 2026 Visuo Labs • Co-Founded &amp; Built by <a href="https://www.linkedin.com/in/animesh-manna-428633157/" target="_blank" rel="noopener">Animesh Manna</a> &amp; Sangita Manna • All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT: Filtering & Live Search -->
+  <script>
+    const appCards = document.querySelectorAll('.card');
+    const searchInput = document.getElementById('appSearch');
+    const searchClear = document.getElementById('searchClear');
+    const filterChips = document.querySelectorAll('.filter-chip');
+    const platformBtns = document.querySelectorAll('.plat-btn');
+    const resultsCount = document.getElementById('resultsCount');
+    const emptyState = document.getElementById('emptyState');
+
+    let activeCategory = 'all';
+    let activePlatform = 'all';
+    let searchQuery = '';
+
+    function filterApps() {
+      let visibleCount = 0;
+      const query = searchQuery.trim().toLowerCase();
+
+      appCards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        const platforms = (card.getAttribute('data-platforms') || '').toLowerCase();
+        const titleData = (card.getAttribute('data-title') || '').toLowerCase();
+        const pkgData = (card.getAttribute('data-pkg') || '').toLowerCase();
+        const cardText = card.innerText.toLowerCase();
+
+        const matchesCategory = (activeCategory === 'all' || category === activeCategory);
+        const matchesPlatform = (activePlatform === 'all' || platforms.includes(activePlatform));
+        const matchesSearch = (!query || titleData.includes(query) || pkgData.includes(query) || cardText.includes(query));
+
+        if (matchesCategory && matchesPlatform && matchesSearch) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (query || activeCategory !== 'all' || activePlatform !== 'all') {
+        resultsCount.textContent = `Showing ${visibleCount} of ${appCards.length} applications`;
+      } else {
+        resultsCount.textContent = `Showing all ${appCards.length} applications`;
+      }
+
+      if (visibleCount === 0) {
+        emptyState.classList.add('visible');
+      } else {
+        emptyState.classList.remove('visible');
+      }
+    }
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        activeCategory = chip.getAttribute('data-category');
+        filterApps();
+      });
+    });
+
+    platformBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        platformBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activePlatform = btn.getAttribute('data-platform');
+        filterApps();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        searchClear.style.display = searchQuery ? 'block' : 'none';
+        filterApps();
+      });
+
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        searchQuery = '';
+        searchClear.style.display = 'none';
+        searchInput.focus();
+        filterApps();
+      });
+    }
+  </script>
+</body>
+</html>
