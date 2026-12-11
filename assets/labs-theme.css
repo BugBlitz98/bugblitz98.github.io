@@ -1,0 +1,1462 @@
+/* ==========================================================================
+   Visuo Labs — Dark Obsidian Google Labs (labs.google) Design System
+   Deep obsidian canvas (#0b0c0e), matte charcoal 24px cards (#151619),
+   Google 4-color accents, clean Outfit + Plus Jakarta Sans typography,
+   and the monumental Google Labs dark obsidian footer.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* Obsidian Canvas & Layered Charcoal Surfaces */
+  --bg: #0b0c0e;
+  --bg-alt: #111215;
+  --bg-card: #151619;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-hover: rgba(255, 255, 255, 0.09);
+  --border: rgba(255, 255, 255, 0.10);
+  --border-hover: rgba(255, 255, 255, 0.26);
+
+  /* High-Contrast Material You / Google Labs Dark Accents */
+  --lime: #a8c7fa;
+  --lime-glow: transparent;
+  --cyan: #7fcfff;
+  --cyan-glow: transparent;
+  --green: #81c995;
+  --green-glow: transparent;
+  --purple: #d7aefb;
+  --purple-glow: transparent;
+  --amber: #fdd663;
+  --amber-glow: transparent;
+  --apple: #f8f9fa;
+  --microsoft: #7fcfff;
+  --android: #81c995;
+
+  /* Google Labs 4-Color Graphic Accents */
+  --labs-blue: #4285f4;
+  --labs-green: #34a853;
+  --labs-yellow: #fbbc04;
+  --labs-red: #ea4335;
+
+  /* Crisp Dark Ink Hierarchy */
+  --text: #f8f9fa;
+  --text-ivory: #e8eaed;
+  --text-secondary: #c4c7c5;
+  --muted: #9aa0a6;
+  --dim: #1c1d21;
+  --card-radius: 24px;
+}
+
+/* ─── BASE & AMBIENT CLEANUP ──────────────────────────────────────────────── */
+html {
+  background-color: #0b0c0e !important;
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0b0c0e !important;
+  color: #f8f9fa !important;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  cursor: auto !important;
+  line-height: 1.6;
+}
+
+/* Remove custom neon cursor & noisy cyberpunk grids/orbs */
+#cursor,
+#cursor-ring,
+.grid-bg,
+.orb,
+.orb-1,
+.orb-2,
+.orb-3 {
+  display: none !important;
+}
+
+body::before {
+  display: none !important;
+}
+
+/* Remove decorative pulsing animations */
+.pill-dot,
+.avail-dot,
+.eco-pulse,
+.exp-badge-dot,
+.live-pulse-dot,
+.pulse-gold-dot {
+  animation: none !important;
+  box-shadow: none !important;
+}
+
+/* ─── TYPOGRAPHY (GOOGLE SANS / OUTFIT GEOMETRIC) ─────────────────────────── */
+h1, h2, h3, h4,
+.hero-headline,
+.why-hire-title,
+.first-dollar-title,
+.author-title,
+.contact-title,
+.featured-title,
+.exp-title,
+.current-title,
+.journey-title,
+.catalog-title,
+.section-main-heading,
+.app-hero-title,
+.chapter-h2,
+.footer-logo,
+.card-title,
+.why-hire-card-title,
+.stage-heading,
+.metric-val,
+.stat-val,
+.stat-num,
+.cs-val,
+.logo-text,
+.brand-title,
+.switcher-title,
+.founder-name,
+.founder-display-name,
+.spotlight-name,
+.explore-more-heading,
+.timeline-heading,
+.step-card-title,
+.founder-journey-title,
+.memoir-title,
+.milestone-title,
+.channel-name,
+.contact-mode-title,
+.email-address,
+.app-p-title,
+.feature-title,
+.platform-avail-name,
+.detail-val,
+.insight-title,
+.why-hire-cta-heading {
+  font-family: 'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  text-transform: none !important;
+  letter-spacing: -0.025em !important;
+  text-shadow: none !important;
+  color: #f8f9fa !important;
+}
+
+p,
+.hero-sub,
+.why-hire-sub,
+.why-hire-card-desc,
+.featured-sub,
+.card-desc,
+.exp-sub,
+.author-desc,
+.contact-desc,
+.current-sub,
+.first-dollar-desc,
+.founder-bio,
+.founder-sub,
+.spotlight-description,
+.spotlight-tagline,
+.milestone-desc,
+.channel-sub,
+.contact-mode-desc,
+.timeline-desc,
+.step-card-desc,
+.stage-narrative,
+.explore-more-sub,
+.memoir-sub,
+.why-hire-cta-sub,
+.metric-label,
+.metric-detail,
+.stat-label,
+.founder-journey-sub,
+.insight-desc,
+.app-p-sub,
+.results-bar-text {
+  color: #c4c7c5 !important;
+}
+
+strong,
+.hero-sub strong,
+.author-desc strong,
+.step-card-desc strong,
+.founder-edu-pill strong {
+  color: #ffffff !important;
+}
+
+.hero-headline {
+  font-size: clamp(2.5rem, 5.5vw, 4.55rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.05 !important;
+  text-wrap: balance;
+  max-width: 960px !important;
+  color: #f8f9fa !important;
+}
+
+.hero-headline-lime {
+  background: linear-gradient(125deg, #ffffff 10%, #a8c7fa 60%, #81c995 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -0.025em !important;
+  margin-top: 6px;
+  display: inline-block;
+}
+
+.why-hire-title,
+.first-dollar-title,
+.author-title,
+.contact-title,
+.featured-title,
+.exp-title,
+.current-title,
+.section-main-heading,
+.chapter-h2,
+.founder-journey-title {
+  font-size: clamp(1.85rem, 3.6vw, 2.85rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.12 !important;
+  text-wrap: balance;
+}
+
+.why-hire-title span,
+.first-dollar-title span {
+  color: #a8c7fa !important;
+  text-shadow: none !important;
+}
+
+.journey-title span.hl-lime {
+  background: linear-gradient(135deg, #a8c7fa, #c2e7ff) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.journey-title span.hl-cyan,
+.catalog-title span {
+  background: linear-gradient(135deg, #81c995, #a8c7fa) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* ─── STICKY TOP NAVIGATION (LABS.GOOGLE DARK OBSIDIAN HEADER) ───────────── */
+header {
+  background: rgba(11, 12, 14, 0.88) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: 12px 0 !important;
+}
+
+.brand-icon,
+.brand-mark {
+  background: #ffffff !important;
+  color: #0b0c0e !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  font-weight: 700 !important;
+}
+
+.logo-text,
+.brand-title {
+  font-weight: 600 !important;
+  font-size: 17px !important;
+  letter-spacing: -0.02em !important;
+  color: #ffffff !important;
+}
+
+.logo-author,
+.brand-sub {
+  color: #9aa0a6 !important;
+  font-weight: 400 !important;
+}
+
+.nav-store-btn,
+.nav-link,
+.btn-nav-back,
+.btn-nav-ghost {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  color: #c4c7c5 !important;
+  border-radius: 9999px !important;
+  padding: 8px 14px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease !important;
+}
+
+.nav-store-btn:hover,
+.nav-link:hover,
+.btn-nav-back:hover,
+.btn-nav-ghost:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.nav-store-btn.exp-nav {
+  background: rgba(168, 199, 250, 0.12) !important;
+  border-color: rgba(168, 199, 250, 0.28) !important;
+  color: #a8c7fa !important;
+}
+
+.nav-store-btn.exp-nav:hover {
+  background: rgba(168, 199, 250, 0.2) !important;
+  border-color: rgba(168, 199, 250, 0.45) !important;
+  color: #ffffff !important;
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
+.menu-bar {
+  background: #f8f9fa !important;
+}
+
+/* Primary Pill CTAs (Crisp White Pill on Obsidian Dark) */
+.nav-cta-btn,
+.btn-nav-apps,
+.btn-hero-hire,
+.btn-why-hire-cta,
+.btn-email-primary,
+.btn-explore-all-catalog,
+.btn-memoir-link,
+.btn-action-primary,
+.mobile-cta-btn {
+  background: #ffffff !important;
+  color: #0b0c0e !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 9999px !important;
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  letter-spacing: -0.01em !important;
+  box-shadow: none !important;
+  transition: background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease !important;
+}
+
+.nav-cta-btn:hover,
+.btn-nav-apps:hover,
+.btn-hero-hire:hover,
+.btn-why-hire-cta:hover,
+.btn-email-primary:hover,
+.btn-explore-all-catalog:hover,
+.btn-memoir-link:hover,
+.btn-action-primary:hover,
+.mobile-cta-btn:hover {
+  background: #e8eaed !important;
+  border-color: #e8eaed !important;
+  color: #0b0c0e !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Secondary Pill Buttons */
+.btn-hero-products,
+.btn-hero-story,
+.btn-action-store,
+.btn-copy-email,
+.btn-era-prev,
+.btn-era-next,
+.btn-profile-badge,
+.founder-mini-btn {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #f8f9fa !important;
+  border-radius: 9999px !important;
+  box-shadow: none !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease !important;
+}
+
+.btn-hero-products:hover,
+.btn-hero-story:hover,
+.btn-action-store:hover,
+.btn-copy-email:hover,
+.btn-era-prev:hover:not(:disabled),
+.btn-era-next:hover:not(:disabled),
+.btn-profile-badge:hover,
+.founder-mini-btn:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.34) !important;
+  color: #ffffff !important;
+  transform: translateY(-1px) !important;
+  box-shadow: none !important;
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  background: #111215 !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+.mobile-drawer-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+.mobile-close-btn {
+  background: #1c1d22 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+}
+
+.mobile-nav-link {
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 16px !important;
+}
+
+.mobile-nav-link .nav-title {
+  color: #f8f9fa !important;
+}
+
+.mobile-nav-link .nav-desc {
+  color: #9aa0a6 !important;
+}
+
+.mobile-nav-link:hover {
+  background: #1e2025 !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* ─── HERO SECTION (DARK OBSIDIAN + SUBTLE GOOGLE LABS 4-COLOR GLOW) ──────── */
+.hero-section,
+.catalog-hero,
+.journey-hero,
+.app-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(66, 133, 244, 0.11) 0%, transparent 42%),
+    radial-gradient(circle at 86% 16%, rgba(251, 188, 4, 0.08) 0%, transparent 38%),
+    radial-gradient(circle at 76% 84%, rgba(52, 168, 83, 0.08) 0%, transparent 40%),
+    #0b0c0e !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: clamp(56px, 7vw, 96px) 0 clamp(44px, 5vw, 68px) !important;
+}
+
+.hero-status-pill,
+.why-hire-badge,
+.featured-badge,
+.first-dollar-pill,
+.contact-pill,
+.exp-badge,
+.hero-pill,
+.catalog-badge,
+.eyebrow,
+.current-pulse-badge.pulse-gold,
+.section-badge-pill,
+.chapter-badge,
+.spotlight-status-pill.pill-gold,
+.author-tag,
+.founder-journey-badge,
+.explore-more-badge,
+.memoir-badge,
+.app-category-pill {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #e8eaed !important;
+  border-radius: 9999px !important;
+  box-shadow: none !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+}
+
+.hero-status-pill .pill-dot,
+.hero-pill .pill-dot,
+.contact-pill .pill-dot {
+  background: #81c995 !important;
+}
+
+.exp-badge-dot {
+  background: #a8c7fa !important;
+}
+
+.pulse-gold-dot {
+  background: #fdd663 !important;
+}
+
+.hero-subnav-pills {
+  color: #9aa0a6 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+}
+
+.hero-author-tag {
+  color: #ffffff !important;
+  border-bottom: 1.5px solid rgba(168, 199, 250, 0.55) !important;
+}
+
+.hero-author-tag:hover {
+  color: #a8c7fa !important;
+  border-bottom-color: #a8c7fa !important;
+}
+
+/* Hero Metrics Strip & Stats */
+.hero-metrics-strip,
+.hero-stats {
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.metric-divider,
+.stat-div {
+  background: rgba(255, 255, 255, 0.10) !important;
+}
+
+.metric-val,
+.stat-num {
+  font-weight: 600 !important;
+  font-size: clamp(1.5rem, 2.8vw, 2rem) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.metric-badge {
+  background: rgba(255, 255, 255, 0.07) !important;
+  color: #e8eaed !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+.text-cyan { color: #7fcfff !important; }
+.text-lime { color: #a8c7fa !important; }
+.text-green { color: #81c995 !important; }
+.text-purple { color: #d7aefb !important; }
+
+.eco-bar-label {
+  color: #9aa0a6 !important;
+}
+
+.eco-pill {
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.11) !important;
+  color: #f8f9fa !important;
+  border-radius: 9999px !important;
+  box-shadow: none !important;
+}
+
+.eco-pill-name {
+  color: #f8f9fa !important;
+}
+
+.eco-pill-count {
+  color: #9aa0a6 !important;
+}
+
+.eco-pill:hover {
+  background: #1f2126 !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+  box-shadow: none !important;
+}
+
+/* ─── CARDS & MODULAR SURFACES (MATTE CHARCOAL 24PX TONAL CARDS) ──────────── */
+.card,
+.why-hire-card,
+.timeline-card,
+.step-card,
+.founder-card,
+.founder-profile-card,
+.story-card,
+.evolution-hub-wrapper,
+.spotlight-showcase-card.card-krishna-theme,
+.first-dollar-showcase,
+.author-showcase,
+.contact-card,
+.explore-more-catalog-banner,
+.why-hire-cta-banner,
+.duo-synergy-banner,
+.milestone-frame,
+.tech-arsenal-wrap,
+.content,
+.content-box,
+.toc,
+.story-sidebar,
+.app-identity-card,
+.channel-card,
+.specs-table,
+.hero-media-box,
+.journey-memoir-cta,
+.app-preview-card {
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.card:hover,
+.why-hire-card:hover,
+.timeline-card:hover,
+.step-card:hover,
+.founder-card:hover,
+.founder-profile-card:hover,
+.story-card:hover,
+.app-identity-card:hover,
+.channel-card:hover,
+.app-preview-card:hover {
+  background: #1b1d22 !important;
+  border-color: rgba(255, 255, 255, 0.24) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Remove neon spotlight pseudo overlays */
+.card::before,
+.timeline-card::before,
+.step-card::before,
+.first-dollar-showcase::before,
+.explore-more-catalog-banner::before,
+.spotlight-showcase-card.card-krishna-theme::before,
+.contact-card::before,
+.author-showcase::before,
+.app-identity-glow {
+  display: none !important;
+}
+
+/* Google Labs 4-Color Top Accents on Cards & Stepper */
+.why-hire-grid .why-hire-card:nth-child(1) { border-top: 3px solid #4285f4 !important; }
+.why-hire-grid .why-hire-card:nth-child(2) { border-top: 3px solid #34a853 !important; }
+.why-hire-grid .why-hire-card:nth-child(3) { border-top: 3px solid #fbbc04 !important; }
+.why-hire-grid .why-hire-card:nth-child(4) { border-top: 3px solid #ea4335 !important; }
+
+.why-hire-num,
+.timeline-step {
+  color: #a8c7fa !important;
+  background: rgba(168, 199, 250, 0.12) !important;
+  border: 1px solid rgba(168, 199, 250, 0.24) !important;
+  border-radius: 9999px !important;
+  padding: 4px 10px !important;
+}
+
+.step-indicator {
+  background: #151619 !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.18) !important;
+  color: #f8f9fa !important;
+  box-shadow: none !important;
+}
+
+.step-indicator .step-num,
+.step-indicator .step-year {
+  color: inherit !important;
+}
+
+.journey-step-item:nth-child(1) .step-indicator { border-color: #4285f4 !important; color: #a8c7fa !important; background: rgba(66, 133, 244, 0.14) !important; }
+.journey-step-item:nth-child(2) .step-indicator { border-color: #34a853 !important; color: #81c995 !important; background: rgba(52, 168, 83, 0.14) !important; }
+.journey-step-item:nth-child(3) .step-indicator { border-color: #fbbc04 !important; color: #fdd663 !important; background: rgba(251, 188, 4, 0.14) !important; }
+.journey-step-item:nth-child(4) .step-indicator { border-color: #ea4335 !important; color: #f28b82 !important; background: rgba(234, 67, 53, 0.14) !important; }
+.journey-step-item:nth-child(5) .step-indicator { border-color: #d7aefb !important; color: #d7aefb !important; background: rgba(215, 174, 251, 0.14) !important; }
+
+.step-track-line {
+  background: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* Remove thick asymmetric left borders */
+.story-card,
+.mini-trajectory-track,
+.sidebar-nav-link.active {
+  border-left-width: 1px !important;
+  border-left-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.sidebar-nav-link {
+  color: #9aa0a6 !important;
+}
+
+.sidebar-nav-link:hover {
+  color: #ffffff !important;
+}
+
+.sidebar-nav-link.active {
+  background: rgba(168, 199, 250, 0.14) !important;
+  color: #a8c7fa !important;
+  border-radius: 12px !important;
+  padding-left: 12px !important;
+}
+
+/* Sub-containers inside dark cards */
+.milestone-box,
+.insight-item,
+.email-action-box,
+.contact-mode-card,
+.edu-showcase-box,
+.overlay-stat-item,
+.platform-avail-card,
+.feature-card,
+.switcher-item,
+.krishna-lang-bar,
+.krishna-extra-perks,
+.mini-trajectory-track,
+.stage-content-right,
+.btn-web-platform,
+.founder-edu-pill,
+.founder-platforms,
+.founder-badge-status,
+.identity-detail-item,
+.tech-chip-badge,
+.app-icon-container,
+.icon-container {
+  background: #1c1d22 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 16px !important;
+  box-shadow: none !important;
+  color: #f8f9fa !important;
+}
+
+.milestone-box:hover,
+.insight-item:hover,
+.email-action-box:hover,
+.contact-mode-card:hover,
+.platform-avail-card:hover,
+.feature-card:hover,
+.switcher-item:hover,
+.btn-web-platform:hover,
+.tech-chip-badge:hover {
+  background: #23252b !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  box-shadow: none !important;
+}
+
+.btn-web-platform .plat-name {
+  color: #f8f9fa !important;
+}
+
+.btn-web-platform .plat-tag {
+  background: rgba(129, 201, 149, 0.14) !important;
+  color: #81c995 !important;
+  border-color: rgba(129, 201, 149, 0.28) !important;
+}
+
+.why-hire-icon-wrap,
+.email-icon-circle,
+.spotlight-icon-wrap.icon-gold,
+.insight-icon,
+.insight-ico,
+.channel-icon {
+  background: rgba(168, 199, 250, 0.10) !important;
+  border: 1px solid rgba(168, 199, 250, 0.22) !important;
+  color: #a8c7fa !important;
+  box-shadow: none !important;
+  border-radius: 14px !important;
+}
+
+.stage-content-right .console-topbar {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.stage-content-right .console-title {
+  color: #e8eaed !important;
+}
+
+.stage-content-right .console-body pre,
+.stage-content-right .console-body code {
+  color: #e8eaed !important;
+}
+
+.stage-content-right .cs-val {
+  color: #a8c7fa !important;
+}
+
+.stage-content-right .cs-lbl {
+  color: #9aa0a6 !important;
+}
+
+/* Specs table & prose */
+.specs-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #c4c7c5 !important;
+}
+
+.specs-table td:first-child {
+  color: #f8f9fa !important;
+  font-weight: 600 !important;
+}
+
+.specs-table tr:hover td {
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.package-id,
+.detail-label,
+.email-label,
+.superpower-label,
+.founder-platforms-label,
+.tech-arsenal-title,
+.platform-avail-title,
+.lang-label {
+  color: #9aa0a6 !important;
+}
+
+/* Card Buttons & Tags */
+.btn-get-app {
+  background: #ffffff !important;
+  color: #0b0c0e !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 9999px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+.btn-get-app:hover {
+  background: #e8eaed !important;
+  border-color: #e8eaed !important;
+  color: #0b0c0e !important;
+  box-shadow: none !important;
+}
+
+.btn-get-app.web-btn {
+  background: rgba(168, 199, 250, 0.14) !important;
+  border: 1px solid rgba(168, 199, 250, 0.3) !important;
+  color: #a8c7fa !important;
+}
+
+.btn-get-app.web-btn:hover {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #0b0c0e !important;
+}
+
+.btn-details-link {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #e8eaed !important;
+  border-radius: 9999px !important;
+  font-weight: 500 !important;
+}
+
+.btn-details-link:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.tag-pill,
+.badge-pill,
+.plat-badge,
+.badge-platform,
+.why-hire-tag-chip,
+.founder-chip,
+.sp-chip,
+.sp-tag,
+.tech-pill,
+.timeline-skill-pill,
+.spotlight-tech-chip,
+.synergy-pill,
+.lang-chip,
+.tag-category {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #c4c7c5 !important;
+  border-radius: 9999px !important;
+}
+
+.tag-apple {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #f8f9fa !important;
+}
+
+.tag-live {
+  color: #81c995 !important;
+  border-color: rgba(129, 201, 149, 0.28) !important;
+  background: rgba(129, 201, 149, 0.10) !important;
+}
+
+.tag-featured,
+.badge-pill {
+  color: #a8c7fa !important;
+  border-color: rgba(168, 199, 250, 0.28) !important;
+  background: rgba(168, 199, 250, 0.10) !important;
+}
+
+/* ─── SEARCH, FILTERS & TIMELINE TRACK (APPS & INDEX) ─────────────────────── */
+.controls-section {
+  background: rgba(11, 12, 14, 0.92) !important;
+  backdrop-filter: blur(18px) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.search-input {
+  border-radius: 9999px !important;
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #f8f9fa !important;
+}
+
+.search-input::placeholder {
+  color: #9aa0a6 !important;
+}
+
+.search-input:focus {
+  border-color: #a8c7fa !important;
+  background: #1a1c20 !important;
+  box-shadow: 0 0 0 3px rgba(168, 199, 250, 0.16) !important;
+}
+
+.search-clear,
+.search-icon {
+  color: #9aa0a6 !important;
+}
+
+.search-clear:hover {
+  color: #ffffff !important;
+}
+
+.filter-chip {
+  border-radius: 9999px !important;
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #c4c7c5 !important;
+  font-weight: 500 !important;
+}
+
+.filter-chip:hover {
+  background: #202227 !important;
+  border-color: rgba(255, 255, 255, 0.26) !important;
+  color: #ffffff !important;
+}
+
+.filter-chip.active {
+  background: #ffffff !important;
+  color: #0b0c0e !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+}
+
+.filter-chip.active .chip-count {
+  background: rgba(11, 12, 14, 0.14) !important;
+  color: #0b0c0e !important;
+}
+
+.platform-selector {
+  border-radius: 9999px !important;
+  background: #151619 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+.plat-btn {
+  border-radius: 9999px !important;
+  color: #9aa0a6 !important;
+}
+
+.plat-btn:hover {
+  color: #ffffff !important;
+}
+
+.plat-btn.active {
+  background: #2a2c32 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+}
+
+/* Interactive Evolution Track */
+.era-track-line {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.era-track-fill {
+  background: linear-gradient(90deg, #4285f4, #34a853, #fbbc04, #ea4335) !important;
+  box-shadow: none !important;
+}
+
+.era-node {
+  background: #151619 !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.era-step-btn.active .era-node {
+  border-color: #a8c7fa !important;
+  background: rgba(168, 199, 250, 0.18) !important;
+  box-shadow: none !important;
+}
+
+.era-step-btn.active .node-dot,
+.dot-btn.active {
+  background: #a8c7fa !important;
+  box-shadow: none !important;
+}
+
+.era-yr {
+  color: #9aa0a6 !important;
+}
+
+.era-nm {
+  color: #f8f9fa !important;
+}
+
+.era-step-btn.active .era-yr {
+  color: #a8c7fa !important;
+}
+
+/* Phone Mockup Frame (Sleek Obsidian Bezel) */
+.phone-device-bezel {
+  background: #0b0c0e !important;
+  border: 8px solid #25272c !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.12) !important;
+}
+
+.phone-device-bezel:hover {
+  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.2) !important;
+}
+
+.phone-caption-strip {
+  color: #9aa0a6 !important;
+}
+
+/* Revenue Frame */
+.revenue-card-frame {
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.6) !important;
+}
+
+.revenue-card-footer {
+  background: #151619 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #f8f9fa !important;
+}
+
+/* App Detail Tabs */
+.tabs-nav {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
+}
+
+.tab-btn {
+  color: #9aa0a6 !important;
+}
+
+.tab-btn:hover {
+  color: #ffffff !important;
+}
+
+.tab-btn.active {
+  color: #ffffff !important;
+}
+
+.tab-btn.active::after {
+  background: #a8c7fa !important;
+  box-shadow: none !important;
+}
+
+/* Sections Spacing & Dividers */
+.current-projects-section,
+.experience-section {
+  background: transparent !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ─── LEGAL & DOCS PAGES (PRIVACY / TERMS) ────────────────────────────────── */
+.content h1,
+.content h2,
+.toc h3 {
+  color: #f8f9fa !important;
+}
+
+.content p,
+.content li,
+.toc a {
+  color: #c4c7c5 !important;
+}
+
+.toc a:hover,
+.content a {
+  color: #a8c7fa !important;
+}
+
+/* ─── MONUMENTAL GOOGLE LABS FOOTER (DARK OBSIDIAN) ───────────────────────── */
+.labs-footer-visual-band {
+  position: relative;
+  width: 100%;
+  height: 54px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none;
+  margin-top: 24px;
+  background: #0b0c0e;
+}
+
+.labs-footer-shapes {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(24px, 5vw, 72px);
+  width: min(1100px, 94vw);
+  transform: translateY(10px);
+}
+
+.labs-shape-blue {
+  width: clamp(92px, 12vw, 148px);
+  height: clamp(54px, 6.5vw, 82px);
+  background: #4285f4;
+  border-radius: 999px 999px 0 0;
+}
+
+.labs-shape-green {
+  width: clamp(104px, 13vw, 160px);
+  height: clamp(58px, 7vw, 88px);
+  background: #34a853;
+  border-radius: 64px 64px 0 0;
+}
+
+.labs-shape-yellow {
+  width: clamp(120px, 14vw, 178px);
+  height: clamp(58px, 7vw, 88px);
+  background: #fbbc04;
+  border-radius: 999px 999px 0 0;
+  position: relative;
+}
+
+.labs-shape-red {
+  width: clamp(86px, 11vw, 136px);
+  height: clamp(50px, 6vw, 76px);
+  background: #ea4335;
+  border-radius: 999px 999px 0 0;
+}
+
+footer {
+  background: #0b0c0e !important;
+  border-top: none !important;
+  padding: 0 !important;
+  color: #f8f9fa !important;
+}
+
+.labs-footer-rule {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.labs-footer-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+}
+
+.labs-footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  padding: 28px 0 18px;
+}
+
+.labs-footer-top-label {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #c4c7c5;
+}
+
+.labs-footer-top-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+}
+
+.labs-footer-top-links a {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #c4c7c5 !important;
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+
+.labs-footer-top-links a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.labs-footer-wordmark-wrap {
+  padding: clamp(18px, 3vw, 34px) 0 clamp(22px, 3.6vw, 42px);
+  text-align: center;
+  overflow: hidden;
+}
+
+.labs-footer-wordmark {
+  display: block;
+  font-family: 'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(3.6rem, 15.8vw, 13.8rem);
+  font-weight: 500;
+  line-height: 0.94;
+  letter-spacing: -0.04em;
+  color: #f8f9fa !important;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.labs-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  padding: 24px 0 36px;
+}
+
+.labs-footer-brand-col {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.labs-footer-mini-logo {
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #f8f9fa !important;
+  text-decoration: none;
+}
+
+.labs-footer-copyright {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px;
+  color: #9aa0a6 !important;
+}
+
+.labs-footer-copyright a {
+  color: #f8f9fa !important;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.labs-footer-copyright a:hover {
+  color: #a8c7fa !important;
+  text-decoration: underline;
+}
+
+.labs-footer-utility-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.labs-footer-utility-links a {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c4c7c5 !important;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.16s ease;
+}
+
+.labs-footer-utility-links a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .labs-footer-visual-band {
+    height: 36px;
+  }
+  .labs-footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .labs-footer-wordmark {
+    font-size: clamp(3.1rem, 16.5vw, 5.5rem);
+  }
+  .labs-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ─── HERO & SECTION 3D MOTION BACKDROPS ───────────────────────────────────── */
+.has-labs-3d-hero,
+.has-labs-3d-section {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.labs-hero-3d-canvas,
+.labs-section-3d-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+
+.labs-section-3d-canvas {
+  opacity: 0.72;
+}
+
+.labs-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 26% 44%, rgba(11, 12, 14, 0.72) 0%, rgba(11, 12, 14, 0.30) 56%, rgba(11, 12, 14, 0.80) 100%),
+    linear-gradient(180deg, rgba(11, 12, 14, 0.25) 0%, rgba(11, 12, 14, 0.12) 52%, rgba(11, 12, 14, 0.92) 100%);
+}
+
+.has-labs-3d-hero > *:not(.labs-hero-3d-canvas):not(.labs-hero-scrim),
+.has-labs-3d-section > *:not(.labs-section-3d-canvas) {
+  position: relative;
+  z-index: 2;
+}
+
+/* ─── MULTI-LAYER 3D INTERACTIVE CARDS & LUMINOUS RIM ─────────────────────── */
+.labs-3d-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.28s ease !important;
+}
+
+.labs-3d-card:hover {
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.62), 0 0 36px rgba(66, 133, 244, 0.08) !important;
+}
+
+/* Pointer-tracked 1px iridescent rim border */
+.labs-3d-card::before {
+  content: '' !important;
+  display: block !important;
+  position: absolute !important;
+  inset: -1px !important;
+  border-radius: inherit !important;
+  padding: 1.5px !important;
+  pointer-events: none !important;
+  opacity: var(--glare-opacity, 0) !important;
+  background: conic-gradient(
+    from var(--border-angle, 120deg) at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(168, 199, 250, 0.65),
+    rgba(129, 201, 149, 0.45),
+    rgba(251, 188, 4, 0.35),
+    transparent 52%,
+    rgba(168, 199, 250, 0.45)
+  ) !important;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0) !important;
+  -webkit-mask-composite: xor !important;
+  mask-composite: exclude !important;
+  transition: opacity 0.25s ease !important;
+  z-index: 4 !important;
+}
+
+/* Volumetric specular sheen clipped cleanly via border-radius */
+.labs-3d-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--glare-opacity, 0);
+  background: radial-gradient(
+    520px circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(255, 255, 255, 0.11),
+    rgba(168, 199, 250, 0.06) 34%,
+    transparent 64%
+  );
+  transition: opacity 0.24s ease;
+  z-index: 3;
+}
+
+/* Genuine Z-axis parallax separation inside hovered 3D cards */
+.labs-3d-card .icon-container,
+.labs-3d-card .why-hire-icon-wrap,
+.labs-3d-card .why-hire-num,
+.labs-3d-card .founder-avatar-wrap,
+.labs-3d-card .founder-photo-box,
+.labs-3d-card .spotlight-icon-wrap,
+.labs-3d-card .milestone-icon,
+.labs-3d-card .phone-screen,
+.labs-3d-card .metric-val,
+.labs-3d-card .card-title,
+.labs-3d-card .why-hire-card-title,
+.labs-3d-card .founder-name,
+.labs-3d-card .founder-display-name,
+.labs-3d-card .spotlight-name,
+.labs-3d-card .btn-get-app,
+.labs-3d-card .btn-details-link,
+.labs-3d-card .founder-mini-btn {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.labs-3d-card:hover .icon-container,
+.labs-3d-card:hover .why-hire-icon-wrap,
+.labs-3d-card:hover .founder-avatar-wrap,
+.labs-3d-card:hover .founder-photo-box,
+.labs-3d-card:hover .spotlight-icon-wrap,
+.labs-3d-card:hover .milestone-icon,
+.labs-3d-card:hover .phone-screen {
+  transform: translateZ(20px);
+}
+
+.labs-3d-card:hover .why-hire-num,
+.labs-3d-card:hover .metric-val,
+.labs-3d-card:hover .card-title,
+.labs-3d-card:hover .why-hire-card-title,
+.labs-3d-card:hover .founder-name,
+.labs-3d-card:hover .founder-display-name,
+.labs-3d-card:hover .spotlight-name {
+  transform: translateZ(14px);
+}
+
+.labs-3d-card:hover .btn-get-app,
+.labs-3d-card:hover .btn-details-link,
+.labs-3d-card:hover .founder-mini-btn {
+  transform: translateZ(10px);
+}
+
+/* Tactile 3D spring lift on ecosystem & platform chips */
+.eco-pill,
+.btn-web-platform {
+  transform-style: preserve-3d;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.22s ease !important;
+}
+
+.eco-pill:hover,
+.btn-web-platform:hover {
+  transform: perspective(700px) translate3d(0, -3px, 12px) rotateX(3deg) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Staggered 3D depth reveal on scroll */
+.labs-3d-reveal {
+  opacity: 0;
+  transform: perspective(1200px) translateY(28px) rotateX(6deg) scale(0.97);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.labs-3d-visible {
+  opacity: 1;
+  transform: perspective(1200px) translateY(0) rotateX(0deg) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .labs-3d-reveal,
+  .labs-3d-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .labs-3d-card,
+  .labs-3d-card:hover * {
+    transform: none !important;
+  }
+  .labs-3d-card::before,
+  .labs-3d-card::after {
+    display: none !important;
+  }
+}
