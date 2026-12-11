@@ -1,4 +1,4 @@
-import * as THREE from '/vendor/three/three.module.js';
+let THREE = null;
 
 const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const FINE_POINTER = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -809,8 +809,24 @@ function initTrending3DEffects() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  initHeroBanner3D();
-  initSection3DScenes();
+async function bootstrapLabs3D() {
   initTrending3DEffects();
-});
+
+  try {
+    THREE = await import('./three/three.module.js');
+    initHeroBanner3D();
+    initSection3DScenes();
+  } catch {
+    const hero = document.querySelector('.hero-section, .catalog-hero, .journey-hero, .app-hero');
+    if (hero) {
+      const canvas = attachHeroBackdrop(hero);
+      initFallbackCanvasWave(hero, canvas);
+    }
+  }
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', bootstrapLabs3D);
+} else {
+  bootstrapLabs3D();
+}
